@@ -8,23 +8,23 @@ import WhatsAppButton from '../../components/WhatsAppButton';
 const BlogIndex = () => {
   const posts = [
     {
-      title: "Engineering a 4x3x1.25 in Rigid Magnetic Jewelry Box: Insert Fit, Board Choice and Landed-Cost Checklist",
-      excerpt: "A procurement guide for 4 x 3 x 1.25 inch rigid magnetic jewelry boxes, covering insert fit, magnetic closure, board selection, sample validation, and landed-cost inputs.",
-      date: "December 28, 2026",
+      title: "4 x 3 x 1.25 in Magnetic Jewelry Boxes: Tolerance, Insert and Freight Engineering",
+      excerpt: "Engineering guide to 4 x 3 x 1.25 inch rigid magnetic jewelry boxes, covering tolerance stack, insert and magnet validation, unit mass, DIM weight and per-unit freight math.",
+      date: "December 29, 2026",
       slug: "4x3-1-25-rigid-magnetic-jewelry-box-engineering",
       image: "/assets/products/product_4f33629d.jpg"
     },
     {
-      title: "Double-Sided Printed Mailer Boxes for Subscription Brands: E-Flute, Print Method and Freight-Cost Guide",
-      excerpt: "Compare white-faced and kraft corrugated mailers for subscription packaging, including inside-and-out printing, structural proofing, dimensional weight, and freight inputs.",
-      date: "December 28, 2026",
+      title: "Double-Sided Printed Subscription Mailers: Registration, Board and Billable Weight",
+      excerpt: "Technical guide to double-sided printed subscription mailers, covering fold registration, board and flute trade-offs, and flat-packed versus erected billable-weight examples.",
+      date: "December 29, 2026",
       slug: "double-sided-printed-mailer-box-subscription-packaging",
       image: "/assets/products/product_093232c1.png"
     },
     {
-      title: "FSC Plastic-Free Luxury Cosmetic Boxes: Material, Coating and Compliance Questions to Ask a Supplier",
-      excerpt: "An evidence-led supplier guide for FSC, plastic-free, and recyclable cosmetic packaging, covering BOM evidence, coatings, inks, inserts, weight formulas, and claim boundaries.",
-      date: "December 28, 2026",
+      title: "FSC and Plastic-Free Luxury Cosmetic Boxes: BOM, Claim Scope and Freight Math",
+      excerpt: "Evidence-led guide to FSC and plastic-free cosmetic packaging, covering BOM scope, claim boundaries, a 3 x 3 x 1 in folding carton freight example and PPWR assumptions.",
+      date: "December 29, 2026",
       slug: "fsc-plastic-free-luxury-cosmetic-box-supplier-guide",
       image: "/assets/products/product_3d59e0c2.png"
     },
