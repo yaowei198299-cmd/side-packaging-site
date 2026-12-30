@@ -8,23 +8,23 @@ import WhatsAppButton from '../../components/WhatsAppButton';
 const BlogIndex = () => {
   const posts = [
     {
-      title: "4 x 3 x 1.25 in Magnetic Jewelry Boxes: Tolerance, Insert and Freight Engineering",
-      excerpt: "Engineering guide to 4 x 3 x 1.25 inch rigid magnetic jewelry boxes, covering tolerance stack, insert and magnet validation, unit mass, DIM weight and per-unit freight math.",
-      date: "December 29, 2026",
+      title: "4 x 3 x 1.25 in Magnetic Jewelry Boxes: Structure Choice and MOQ Economics",
+      excerpt: "Compare four closure structures at 4 x 3 x 1.25 inches, with USD 510 fixed-cost amortisation at 300, 1,000 and 3,000 units and flat per-unit freight math.",
+      date: "December 30, 2026",
       slug: "4x3-1-25-rigid-magnetic-jewelry-box-engineering",
       image: "/assets/products/product_4f33629d.jpg"
     },
     {
-      title: "Double-Sided Printed Subscription Mailers: Registration, Board and Billable Weight",
-      excerpt: "Technical guide to double-sided printed subscription mailers, covering fold registration, board and flute trade-offs, and flat-packed versus erected billable-weight examples.",
-      date: "December 29, 2026",
+      title: "Subscription Mailer Size Ladder: One Box or Three, and What It Costs",
+      excerpt: "Compare one mailer size with a three-size ladder, including 1,062 kg vs 829.8 kg monthly billable weight, depth savings, tooling cost and carrier rounding rules.",
+      date: "December 30, 2026",
       slug: "double-sided-printed-mailer-box-subscription-packaging",
       image: "/assets/products/product_093232c1.png"
     },
     {
-      title: "FSC and Plastic-Free Luxury Cosmetic Boxes: BOM, Claim Scope and Freight Math",
-      excerpt: "Evidence-led guide to FSC and plastic-free cosmetic packaging, covering BOM scope, claim boundaries, a 3 x 3 x 1 in folding carton freight example and PPWR assumptions.",
-      date: "December 29, 2026",
+      title: "Cheap Coating, Expensive Claim: Finish Choices on FSC and Plastic-Free Cosmetic Boxes",
+      excerpt: "Compare aqueous varnish and BOPP lamination on FSC and plastic-free cosmetic boxes, with 0.13 g vs 0.44 g film mass, 7.49 kg DIM freight math and claim-scope evidence.",
+      date: "December 30, 2026",
       slug: "fsc-plastic-free-luxury-cosmetic-box-supplier-guide",
       image: "/assets/products/product_3d59e0c2.png"
     },
