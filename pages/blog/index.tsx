@@ -8,23 +8,23 @@ import WhatsAppButton from '../../components/WhatsAppButton';
 const BlogIndex = () => {
   const posts = [
     {
-      title: "4 x 3 x 1.25 in Magnetic Jewelry Boxes: Structure Choice and MOQ Economics",
-      excerpt: "Compare four closure structures at 4 x 3 x 1.25 inches, with USD 510 fixed-cost amortisation at 300, 1,000 and 3,000 units and flat per-unit freight math.",
-      date: "December 30, 2026",
+      title: "From USD 1.20 to USD 2.27: DDP Landed Cost Anatomy for 4 x 3 x 1.25 in Magnetic Jewelry Boxes",
+      excerpt: "Reconcile a USD 1.20 goods price with a USD 2.27 landed cost, covering tooling, freight, duty and clearance across 300, 1,000 and 3,000 units.",
+      date: "December 31, 2026",
       slug: "4x3-1-25-rigid-magnetic-jewelry-box-engineering",
       image: "/assets/products/product_4f33629d.jpg"
     },
     {
-      title: "Subscription Mailer Size Ladder: One Box or Three, and What It Costs",
-      excerpt: "Compare one mailer size with a three-size ladder, including 1,062 kg vs 829.8 kg monthly billable weight, depth savings, tooling cost and carrier rounding rules.",
-      date: "December 30, 2026",
+      title: "What a Stronger Mailer Is Worth: Damage Economics for Subscription Shippers",
+      excerpt: "Compare a USD 0.18 per unit mailer upgrade against a 2% damage rate costing USD 1,020 per 1,000 shipments, with a 3.53 events per 1,000 break-even.",
+      date: "December 31, 2026",
       slug: "double-sided-printed-mailer-box-subscription-packaging",
       image: "/assets/products/product_093232c1.png"
     },
     {
-      title: "Cheap Coating, Expensive Claim: Finish Choices on FSC and Plastic-Free Cosmetic Boxes",
-      excerpt: "Compare aqueous varnish and BOPP lamination on FSC and plastic-free cosmetic boxes, with 0.13 g vs 0.44 g film mass, 7.49 kg DIM freight math and claim-scope evidence.",
-      date: "December 30, 2026",
+      title: "Three Parcels or One? Set Consolidation for Cosmetic Gift Sets",
+      excerpt: "Compare three parcels with one set carton: 1.062 kg vs 0.796 kg billable weight and 25% material savings, with insert, returns and claim trade-offs.",
+      date: "December 31, 2026",
       slug: "fsc-plastic-free-luxury-cosmetic-box-supplier-guide",
       image: "/assets/products/product_3d59e0c2.png"
     },
