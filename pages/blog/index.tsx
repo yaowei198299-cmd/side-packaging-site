@@ -8,23 +8,23 @@ import WhatsAppButton from '../../components/WhatsAppButton';
 const BlogIndex = () => {
   const posts = [
     {
-      title: "From USD 1.20 to USD 2.27: DDP Landed Cost Anatomy for 4 x 3 x 1.25 in Magnetic Jewelry Boxes",
-      excerpt: "Reconcile a USD 1.20 goods price with a USD 2.27 landed cost, covering tooling, freight, duty and clearance across 300, 1,000 and 3,000 units.",
-      date: "December 31, 2026",
+      title: "Air or Sea at Low MOQ 300: The Freight Mode Arithmetic for Magnetic Jewelry Boxes",
+      excerpt: "Compare air express and sea LCL on 300 units: USD 131.40 vs USD 26.28, a USD 0.35 per unit premium, and why one lost week costs more than the freight gap.",
+      date: "January 1, 2027",
       slug: "4x3-1-25-rigid-magnetic-jewelry-box-engineering",
       image: "/assets/products/product_4f33629d.jpg"
     },
     {
-      title: "What a Stronger Mailer Is Worth: Damage Economics for Subscription Shippers",
-      excerpt: "Compare a USD 0.18 per unit mailer upgrade against a 2% damage rate costing USD 1,020 per 1,000 shipments, with a 3.53 events per 1,000 break-even.",
-      date: "December 31, 2026",
+      title: "How Many Variants Can One Mailer Dieline Carry? Plate Cost, MOQ and Part-Filled Cartons",
+      excerpt: "Compare a USD 90 plate set with a USD 0.04 label, a 2,250-unit break-even, and a half carton that bills 122 g per unit instead of 73 g.",
+      date: "January 1, 2027",
       slug: "double-sided-printed-mailer-box-subscription-packaging",
       image: "/assets/products/product_093232c1.png"
     },
     {
-      title: "Three Parcels or One? Set Consolidation for Cosmetic Gift Sets",
-      excerpt: "Compare three parcels with one set carton: 1.062 kg vs 0.796 kg billable weight and 25% material savings, with insert, returns and claim trade-offs.",
-      date: "December 31, 2026",
+      title: "Insert Thickness Is a Freight Decision: Paperboard, Moulded Fibre and EVA in a Cosmetic Gift Box",
+      excerpt: "Compare 3 mm paperboard, 12 mm moulded fibre and 20 mm EVA: 0.518 kg to 0.623 kg billable weight and USD 631 more freight per 1,000 orders.",
+      date: "January 1, 2027",
       slug: "fsc-plastic-free-luxury-cosmetic-box-supplier-guide",
       image: "/assets/products/product_3d59e0c2.png"
     },
