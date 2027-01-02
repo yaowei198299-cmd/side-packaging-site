@@ -8,23 +8,23 @@ import WhatsAppButton from '../../components/WhatsAppButton';
 const BlogIndex = () => {
   const posts = [
     {
-      title: "Air or Sea at Low MOQ 300: The Freight Mode Arithmetic for Magnetic Jewelry Boxes",
-      excerpt: "Compare air express and sea LCL on 300 units: USD 131.40 vs USD 26.28, a USD 0.35 per unit premium, and why one lost week costs more than the freight gap.",
-      date: "January 1, 2027",
+      title: "Sample Economics: What a Re-Sample Costs Against What a Missed Defect Costs",
+      excerpt: "Compare a USD 107.50 sample round with USD 491.40 to replace a defective run and USD 762 for one slipped week, plus why the courier minimum sets the first bill.",
+      date: "January 2, 2027",
       slug: "4x3-1-25-rigid-magnetic-jewelry-box-engineering",
       image: "/assets/products/product_4f33629d.jpg"
     },
     {
-      title: "How Many Variants Can One Mailer Dieline Carry? Plate Cost, MOQ and Part-Filled Cartons",
-      excerpt: "Compare a USD 90 plate set with a USD 0.04 label, a 2,250-unit break-even, and a half carton that bills 122 g per unit instead of 73 g.",
-      date: "January 1, 2027",
+      title: "Pallet Loadability: How the Master Carton Layout Decides Units per Pallet",
+      excerpt: "Two 100-unit cartons for the same box yield 4,400 vs 3,600 units per pallet and 88,000 vs 72,000 per 40HQ, decided by carton height.",
+      date: "January 2, 2027",
       slug: "double-sided-printed-mailer-box-subscription-packaging",
       image: "/assets/products/product_093232c1.png"
     },
     {
-      title: "Insert Thickness Is a Freight Decision: Paperboard, Moulded Fibre and EVA in a Cosmetic Gift Box",
-      excerpt: "Compare 3 mm paperboard, 12 mm moulded fibre and 20 mm EVA: 0.518 kg to 0.623 kg billable weight and USD 631 more freight per 1,000 orders.",
-      date: "January 1, 2027",
+      title: "When Actual Weight Beats DIM Weight: Freight Levers for Soap, Candles and Other Dense Goods",
+      excerpt: "12 soap bars at 1.34 kg and 379 kg/m3: the 200 kg/m3 threshold, why shrinking the carton saves USD 0.00, and what 8 g per bar is worth.",
+      date: "January 2, 2027",
       slug: "fsc-plastic-free-luxury-cosmetic-box-supplier-guide",
       image: "/assets/products/product_3d59e0c2.png"
     },
